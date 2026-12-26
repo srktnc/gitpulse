@@ -1,0 +1,1 @@
+gitpulse analyze . --out activity
