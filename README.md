@@ -4,6 +4,22 @@
 
 Turn local Git history into an offline dashboard and a shareable activity SVG.
 
+## Package installation
+
+Install [srktnc-gitpulse](https://crates.io/crates/srktnc-gitpulse) with stable Rust.
+
+```sh
+cargo install --locked srktnc-gitpulse --version 0.1.0
+```
+
+With [Homebrew](https://github.com/srktnc/homebrew-packages#homebrew), review the [formula](https://github.com/srktnc/homebrew-packages/blob/main/Formula/gitpulse.rb) before trusting it.
+
+```sh
+brew tap srktnc/packages
+brew trust --formula srktnc/packages/gitpulse
+brew install srktnc/packages/gitpulse
+```
+
 ## Analyze a local checkout
 
 Download a release binary, or run with Git and stable Rust
